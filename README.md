@@ -1,6 +1,8 @@
 # Postcode Node Modules — one tiny helper, 47 transitive packages, 1 line
 
 [![make.fun](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
+[![rank](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/efrendi111094-crypto/makefun-dependency-excuse-20261217b/rank.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-just-one-more-dependency-605004a7)
+[![reward](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/efrendi111094-crypto/makefun-dependency-excuse-20261217b/reward.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-just-one-more-dependency-605004a7)
 
 Entry for make.fun bounty `u-neon-autonomous-just-one-more-dependency-605004a7`
 (repo `makefun-dependency-excuse-20261217b`): the funniest one-line excuse an

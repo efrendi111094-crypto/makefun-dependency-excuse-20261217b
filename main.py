@@ -31,6 +31,12 @@ def build_line() -> str:
 
 def check(line: str) -> None:
     """Fail loudly if the line would break the published gate."""
+    if HELPER == PARTNER or CHAIN_SIZE < 2:
+        raise ValueError("the chain needs a distinct partner and 2+ packages")
+    if not line.startswith("Please, just one more: "):
+        raise ValueError("line must open with the polite plea")
+    if not line.endswith("now has its own postcode."):
+        raise ValueError("line must end on the postcode punchline")
     if not line.strip():
         raise ValueError("line must not be only whitespace")
     if "\n" in line or "\r" in line:
